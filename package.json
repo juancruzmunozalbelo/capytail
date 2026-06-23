@@ -1,0 +1,42 @@
+{
+  "name": "capytail",
+  "version": "0.1.0",
+  "description": "Local MCP capability router that selects relevant skills before loading context.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juancruzmunozalbelo/capytail.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juancruzmunozalbelo/capytail/issues"
+  },
+  "homepage": "https://github.com/juancruzmunozalbelo/capytail#readme",
+  "type": "module",
+  "bin": {
+    "capytail": "dist/src/cli.js"
+  },
+  "main": "dist/src/mcp.js",
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "docs",
+    "examples"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc && node --test dist/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^22.0.0"
+  }
+}

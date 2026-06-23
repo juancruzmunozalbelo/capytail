@@ -1,0 +1,45 @@
+{
+  "sources": {
+    "skillRoots": [
+      ".capytail/skills",
+      ".pi/skills",
+      "skills"
+    ],
+    "skillRegistryFiles": [
+      ".atl/skill-registry.md"
+    ],
+    "mcpRecommendations": [
+      {
+        "id": "github",
+        "name": "GitHub MCP",
+        "tools": ["pull_request_read", "issue_read"],
+        "description": "Use for GitHub issue and pull request lookup.",
+        "tags": ["github", "pull-request", "issue"]
+      }
+    ],
+    "agents": [
+      {
+        "id": "reviewer",
+        "name": "Reviewer",
+        "description": "Fresh-context code reviewer.",
+        "tags": ["review", "diff"],
+        "path": ".capytail/agents/reviewer.md"
+      }
+    ]
+  },
+  "bypassAlwaysOn": [
+    { "id": "lumen", "reason": "context reducer" },
+    { "id": "headroom", "reason": "context reducer" },
+    { "id": "context-mode", "reason": "context reducer" }
+  ],
+  "graph": {
+    "projectId": "project:example",
+    "edges": [
+      {
+        "from": "project:example",
+        "relation": "project_has_skill",
+        "to": "skill:project:code-review"
+      }
+    ]
+  }
+}
